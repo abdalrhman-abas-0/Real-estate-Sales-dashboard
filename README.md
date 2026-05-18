@@ -9,11 +9,11 @@
 
 | Operations Overview | Trends & Responsiveness |
 |---|---|
-| ![Overview Page](.\screenshots\overview.png) | ![Trends Page](.\screenshots\trends.png) |
+| ![Overview Page](./screenshots/overview.png) | ![Trends Page](./screenshots/trends.png) |
 
 | Sales Rep Performance | Drop-off Analysis |
 |---|---|
-| ![Rep Performance Page](.\screenshots\rep_performance.png) | ![Dropoff Page](.\screenshots\dropoff.png) |
+| ![Rep Performance Page](./screenshots/rep_performance.png) | ![Dropoff Page](./screenshots/dropoff.png) |
 
 ---
 
